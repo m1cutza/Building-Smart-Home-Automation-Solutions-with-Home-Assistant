@@ -1,0 +1,27 @@
+# Chapter 10-specific temperature sensors added via the ESP32 Temperature Hub.
+mqtt:
+  sensor:
+    - name: "Backyard Temperature"
+      state_topic: "tele/ESP32_TEMPERATURE_HUB/SENSOR"
+      value_template: '{{ value_json.ATC19f133.Temperature }}'
+      icon: mdi:thermometer-bluetooth
+
+    - name: "Kid1_room Temperature"
+      state_topic: "tele/ESP32_TEMPERATURE_HUB/SENSOR"
+      value_template: '{{ value_json.ATC6570e7.Temperature }}'
+      icon: mdi:thermometer-bluetooth
+
+    - name: "Kid2_room Temperature"
+      state_topic: "tele/ESP32_TEMPERATURE_HUB/SENSOR"
+      value_template: '{{ value_json.ATC969ab4.Temperature }}'
+      icon: mdi:thermometer-bluetooth
+
+    - name: "kitchen Temperature"
+      state_topic: "tele/ESP32_TEMPERATURE_HUB/SENSOR"
+      value_template: '{{ value_json.ATCad7637.Temperature }}'
+      icon: mdi:thermometer-bluetooth
+
+    - name: "Master Bedroom Temperature"
+      state_topic: "tele/ESP32_TEMPERATURE_HUB/SENSOR"
+      value_template: '{{ value_json.ATC5d22d1.Temperature }}'
+      icon: mdi:thermometer-bluetooth
