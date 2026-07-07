@@ -16,7 +16,7 @@ mqtt:
       value_template: '{{ value_json.ATC969ab4.Temperature }}'
       icon: mdi:thermometer-bluetooth
 
-    - name: "kitchen Temperature"
+    - name: "Kitchen Temperature"
       state_topic: "tele/ESP32_TEMPERATURE_HUB/SENSOR"
       value_template: '{{ value_json.ATCad7637.Temperature }}'
       icon: mdi:thermometer-bluetooth
