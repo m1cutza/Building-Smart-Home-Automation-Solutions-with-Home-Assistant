@@ -15,6 +15,11 @@ script: !include scripts.yaml
 scene: !include scenes.yaml
 #sensor: !include sensor.yaml
 
+recorder:
+  auto_purge: true
+  purge_keep_days: 7
+  commit_interval: 30
+
 mqtt:
     binary_sensor:
       - unique_id: binary_sensor.garage_pir
