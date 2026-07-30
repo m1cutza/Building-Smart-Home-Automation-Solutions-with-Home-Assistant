@@ -4,7 +4,7 @@ This file provides guidance for AI assistants working with this repository.
 
 ## Project Overview
 
-This is the companion code repository for the Packt book **"Building Smart Home Automation Solutions with Home Assistant"** by Marco Carvalho. It contains configuration files, automation examples, device firmware dumps, Node-RED flows, Grafana dashboards, and tutorial videos for building a smart home automation system.
+This is the companion code repository for the Packt book **"Building Smart Home Automation Solutions with Home Assistant"** by Oana in follow up on . It contains configuration files, automation examples, device firmware dumps, Node-RED flows, Grafana dashboards, and tutorial videos for building a smart home automation system.
 
 **License:** MIT (Copyright 2023 Packt)
 
